@@ -3,8 +3,35 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Lucy — Software Engineer and Full-Stack Developer building real-world digital products and scalable systems.">
-<title>LUCIANA | Software Engineer & Full-Stack Developer</title>
+<title>Luciana Okorie | Software Engineer – Backend &amp; Distributed Systems</title>
+<meta name="description" content="Okorie Luciana Chinaecherem is a software engineer in Lagos, Nigeria. Explore her work on payment reliability, distributed systems and Kubernetes.">
+<link rel="canonical" href="https://my-portfolio-one-sage-32.vercel.app/">
+<meta property="og:title" content="Luciana Okorie | Software Engineer – Backend &amp; Distributed Systems">
+<meta property="og:description" content="Okorie Luciana Chinaecherem is a software engineer in Lagos, Nigeria. Explore her work on payment reliability, distributed systems and Kubernetes.">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://my-portfolio-one-sage-32.vercel.app/">
+<meta property="og:image" content="https://my-portfolio-one-sage-32.vercel.app/assets/Lucy.jpg">
+<meta property="og:image:alt" content="Luciana Okorie, software engineer">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": "https://my-portfolio-one-sage-32.vercel.app/",
+  "mainEntity": {
+    "@type": "Person",
+    "@id": "https://my-portfolio-one-sage-32.vercel.app/#luciana",
+    "name": "Okorie Luciana Chinaecherem",
+    "alternateName": "Luciana Okorie",
+    "jobTitle": "Software Engineer",
+    "url": "https://my-portfolio-one-sage-32.vercel.app/",
+    "image": "https://my-portfolio-one-sage-32.vercel.app/assets/Lucy.jpg",
+    "sameAs": [
+      "https://github.com/Luciana-Okorie",
+      "https://www.linkedin.com/in/luciana-okorie-b6072b2b8"
+    ]
+  }
+}</script>
+<style>.project h3 a{color:inherit;text-decoration:none}.project h3 a:hover,.project h3 a:focus-visible{color:var(--accent);text-decoration:underline}</style>
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -25,9 +52,9 @@
 <main>
 <section id="home" class="hero">
   <div class="hero-copy">
-    <p class="eyebrow">SOFTWARE ENGINEER · FULL-STACK DEVELOPER</p>
+    <p class="eyebrow">LUCIANA OKORIE · SOFTWARE ENGINEER</p>
     <h1>I build products that<br><em>solve real problems.</em></h1>
-    <p class="lead">I design and build responsive interfaces, reliable APIs, real-time systems and distributed applications — from the first idea to a working product.</p>
+    <p class="lead">I build backend services and distributed systems. My work focuses on keeping payments accurate, orders moving and live dashboards up to date when services fail.</p>
     <div class="actions">
       <a class="primary" href="#work">Explore my work <span>↓</span></a>
       <a class="secondary" href="assets/Luciana_Okorie_Resume.pdf" target="_blank">View resume ↗</a>
@@ -41,10 +68,10 @@
   <!-- IMAGE PLACEHOLDER: put your photo at assets/Lucy.jpg (or change the extension below) -->
   <div class="portrait-card">
     <div class="portrait-frame">
-      <img src="assets/Lucy.jpg" alt="Lucy — Software Engineer" onerror="this.style.display='none'; this.parentElement.classList.add('photo-missing');">
+      <img src="assets/Lucy.jpg" alt="Luciana Okorie, software engineer in Lagos" onerror="this.style.display='none'; this.parentElement.classList.add('photo-missing');">
       <div class="photo-placeholder">
         <span>Lucy</span>
-        <small>Place your photo here</small>
+        <small>Luciana Okorie</small>
       </div>
     </div>
     <div class="portrait-note"><span></span> Currently building & learning in public</div>
@@ -61,7 +88,7 @@
 <section id="work" class="section">
   <div class="section-head">
     <div><p class="eyebrow">SELECTED WORK</p><h2>Things I've built.</h2></div>
-    <p>Projects are presented by the problem they solve — not just the technologies behind them.</p>
+    <p>Select a project title to open its own page, or use “View case study” for a quick overview.</p>
   </div>
   <div class="filters">
     <button class="filter active" data-filter="all">All</button>
@@ -75,7 +102,7 @@
       data-desc="A real-time event analytics platform that ingests application events, processes them through a streaming pipeline, stores live state and historical analytics separately, and pushes dashboard updates without refresh."
       data-link="https://github.com/Luciana-Okorie/streampulse">
       <div class="project-top"><span>01 / SYSTEMS</span><span>CASE STUDY ↗</span></div>
-      <h3>StreamPulse</h3><p>Real-time event analytics without the refresh button.</p>
+      <h3><a href="/streampulse.html">StreamPulse</a></h3><p>Real-time event analytics without the refresh button.</p>
       <div class="tags"><i>Go</i><i>Kafka</i><i>Redis</i><i>ClickHouse</i></div>
       <button class="case-btn">View case study →</button>
     </article>
@@ -86,7 +113,7 @@
       data-desc="Backend architecture and implementation for an AI-grounded marketing operating system built for African SMEs. Work includes backend services and application workflows, API architecture and documentation standards, organization-level data isolation, permission-aware access patterns, and controlled AI retrieval through defined interfaces. YOVIQ is a private product-team project; further implementation details can be discussed on request."
       data-link="https://github.com/Luciana-Okorie">
       <div class="project-top"><span>BACKEND / PRODUCT TEAM</span><span>CASE STUDY ↗</span></div>
-      <h3>YOVIQ</h3><p>Backend foundations for an AI-grounded marketing operating system for African SMEs.</p>
+      <h3><a href="/yoviq.html">YOVIQ</a></h3><p>Backend foundations for an AI-grounded marketing operating system for African SMEs.</p>
       <div class="tags"><i>NestJS</i><i>PostgreSQL</i><i>REST APIs</i><i>AI Integration</i></div>
       <button class="case-btn">View case study →</button>
     </article>
@@ -97,7 +124,7 @@
       data-desc="A simulated payment and ledger system built around double-entry accounting. It uses idempotency, PostgreSQL row-level locking, transactional outbox delivery, reconciliation, gRPC contracts, and saga orchestration to protect financial correctness under retries, crashes, and concurrent transfers."
       data-link="https://github.com/Luciana-Okorie/finpay">
       <div class="project-top"><span>BACKEND / FINTECH SYSTEMS</span><span>CASE STUDY ↗</span></div>
-      <h3>FinPay</h3><p>A payment platform focused on ledger integrity and reliable transaction processing.</p>
+      <h3><a href="/finpay.html">FinPay</a></h3><p>A payment platform focused on ledger integrity and reliable transaction processing.</p>
       <div class="tags"><i>Go</i><i>PostgreSQL</i><i>Redis</i><i>Redpanda</i></div>
       <button class="case-btn">View case study →</button>
     </article>
@@ -108,7 +135,7 @@
       data-desc="A Go-based payment resilience engine that simulates partial payment-rail failures. It separates rail health, payment state, verification-before-retry, idempotent processing, and reconciliation so a delayed rail does not take down unaffected channels or cause duplicate credits."
       data-link="https://github.com/Luciana-Okorie/payment-rail-resilience">
       <div class="project-top"><span>BACKEND / PAYMENT RELIABILITY</span><span>CASE STUDY ↗</span></div>
-      <h3>Payment Rail Resilience</h3><p>Keeping payments consistent when one payment rail becomes unreliable.</p>
+      <h3><a href="/payment-rail-resilience.html">Payment Rail Resilience</a></h3><p>Keeping payments consistent when one payment rail becomes unreliable.</p>
       <div class="tags"><i>Go</i><i>PostgreSQL</i><i>Docker</i><i>OpenAPI</i></div>
       <button class="case-btn">View case study →</button>
     </article>
@@ -119,7 +146,7 @@
       data-desc="A Kubernetes security and reliability project focused on identifying cluster configuration and workload health issues. The project demonstrates Go-based backend engineering and working with Kubernetes environments. See the repository for the implemented checks, architecture, and current capabilities."
       data-link="https://github.com/Luciana-Okorie/kubeshield">
       <div class="project-top"><span>BACKEND / INFRASTRUCTURE</span><span>CASE STUDY ↗</span></div>
-      <h3>KubeShield</h3><p>Kubernetes security and reliability checks for healthier, better-configured clusters.</p>
+      <h3><a href="/kubeshield.html">KubeShield</a></h3><p>Kubernetes security and reliability checks for healthier, better-configured clusters.</p>
       <div class="tags"><i>Go</i><i>Kubernetes</i><i>Docker</i><i>REST APIs</i></div>
       <button class="case-btn">View case study →</button>
     </article>
@@ -128,7 +155,7 @@
       data-desc="A collaborative project-management platform with real-time task synchronization, presence, comments, role-based access and an AI assistant for breaking work into actionable tasks."
       data-link="https://github.com/Luciana-Okorie/CollabBoard">
       <div class="project-top"><span>02 / COLLABORATION</span><span>CASE STUDY ↗</span></div>
-      <h3>CollabBoard</h3><p>A shared workspace where teams can actually work together in real time.</p>
+      <h3><a href="/collabboard.html">CollabBoard</a></h3><p>A shared workspace where teams can actually work together in real time.</p>
       <div class="tags"><i>Next.js</i><i>Yjs</i><i>Redis</i><i>AI</i></div>
       <button class="case-btn">View case study →</button>
     </article>
@@ -137,7 +164,7 @@
       data-desc="A distributed order-fulfillment platform designed around asynchronous service communication, idempotency, retries, transactional outbox patterns and failure recovery."
       data-link="https://github.com/Luciana-Okorie/fulfillx">
       <div class="project-top"><span>03 / DISTRIBUTED</span><span>CASE STUDY ↗</span></div>
-      <h3>FulfillX</h3><p>Order processing designed for failure, not just the happy path.</p>
+      <h3><a href="/fulfillx.html">FulfillX</a></h3><p>Order processing designed for failure, not just the happy path.</p>
       <div class="tags"><i>Go</i><i>Kafka</i><i>PostgreSQL</i><i>Redis</i></div>
       <button class="case-btn">View case study →</button>
     </article>
@@ -146,7 +173,7 @@
       data-desc="An evidence-oriented AI backend connecting claims with supporting evidence through API workflows and vector search."
       data-link="https://github.com/Luciana-Okorie/TrustLens">
       <div class="project-top"><span>04 / AI</span><span>CASE STUDY ↗</span></div>
-      <h3>TrustLens</h3><p>Exploring how AI systems can connect claims to evidence.</p>
+      <h3><a href="/trustlens.html">TrustLens</a></h3><p>Exploring how AI systems can connect claims to evidence.</p>
       <div class="tags"><i>Python</i><i>FastAPI</i><i>pgvector</i></div>
       <button class="case-btn">View case study →</button>
     </article>
@@ -155,7 +182,7 @@
       data-desc="A student-focused mobile productivity application designed to help students organize academic work and everyday tasks."
       data-link="https://github.com/Luciana-Okorie/CampusFlow">
       <div class="project-top"><span>05 / MOBILE</span><span>CASE STUDY ↗</span></div>
-      <h3>CampusFlow</h3><p>A mobile-first student productivity experience.</p>
+      <h3><a href="/campusflow.html">CampusFlow</a></h3><p>A mobile-first student productivity experience.</p>
       <div class="tags"><i>React Native</i><i>Expo</i><i>TypeScript</i></div>
       <button class="case-btn">View case study →</button>
     </article>
@@ -164,7 +191,7 @@
       data-desc="A real-time customer-support platform focused on role-based access, communication and support analytics."
       data-link="https://github.com/Luciana-Okorie/FlowDesk">
       <div class="project-top"><span>06 / REAL-TIME</span><span>CASE STUDY ↗</span></div>
-      <h3>FlowDesk</h3><p>Customer support with live communication and useful operational data.</p>
+      <h3><a href="/flowdesk.html">FlowDesk</a></h3><p>Customer support with live communication and useful operational data.</p>
       <div class="tags"><i>React</i><i>Express</i><i>Socket.IO</i></div>
       <button class="case-btn">View case study →</button>
     </article>
@@ -174,9 +201,9 @@
 <section id="about" class="split section">
   <div><p class="eyebrow">A LITTLE ABOUT ME</p><h2>Curious by default.<br>Serious about the work.</h2></div>
   <div class="about-copy">
-    <p>I'm a Software Engineer and Full-Stack Developer who enjoys turning ideas into working software — especially when the problem is a little difficult.</p>
-    <p>My recent work has taken me from interfaces and APIs into event-driven architecture, real-time collaboration, distributed systems, AI integrations, databases, containers and observability.</p>
-    <p>I don't want to only know how to make an application work. I want to understand what happens when it gets busy, when a service fails, when data goes out of sync, and when users need it to feel effortless.</p>
+    <p>I'm Okorie Luciana Chinaecherem. I go by Luciana Okorie, and I'm a software engineer based in Lagos, Nigeria. I work with Go, TypeScript, NestJS and PostgreSQL.</p>
+    <p>At YOVIQ, I work on backend architecture and API standards for a marketing platform for African businesses. At Moist Digital Market, I coordinate a 12-person team across backend, frontend and design.</p>
+    <p>I also mentor aspiring developers. One question I keep coming back to in my own projects is what happens when a payment succeeds but the confirmation never arrives. My payment reconciliation project explores how to check the outcome before retrying.</p>
   </div>
 </section>
 
@@ -221,7 +248,7 @@
 </section>
 </main>
 
-<footer><span>Lucy © 2026</span><span>Built with curiosity & code.</span></footer>
+<footer><span>Luciana Okorie © 2026</span><span>Built with curiosity & code.</span></footer>
 
 <div class="modal" id="modal" aria-hidden="true">
   <div class="modal-card">
